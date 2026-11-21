@@ -1,23 +1,23 @@
 {
  "brief": {
-  "issue": "2026-11-10",
-  "prevIssue": "2026-11-03",
+  "issue": "2026-11-17",
+  "prevIssue": "2026-11-10",
   "denver": {
    "id": "denver",
    "label": "Denver",
    "cells": 52,
-   "dryNow": 31.0,
-   "dryNowPrev": 21.0,
-   "dryAhead": 43.7,
+   "dryNow": 43.1,
+   "dryNowPrev": 31.0,
+   "dryAhead": 47.9,
    "f80": {
-    "mean": 0.1154,
+    "mean": 0.1555,
     "state": "probability"
    },
    "f90": {
-    "mean": 0.038,
+    "mean": 0.0576,
     "state": "probability"
    },
-   "f80Prev": 0.0941,
+   "f80Prev": 0.1154,
    "rows": [
     {
      "cat": 2,
@@ -34,23 +34,23 @@
     "id": "upper_south_platte",
     "label": "Upper South Platte",
     "cells": 202,
-    "dryNow": 16.4,
-    "dryNowPrev": 22.9,
-    "dryAhead": 40.7,
+    "dryNow": 46.7,
+    "dryNowPrev": 16.4,
+    "dryAhead": 49.3,
     "f80": {
-     "mean": 0.1089,
+     "mean": 0.1888,
      "state": "probability"
     },
     "f90": {
-     "mean": 0.0352,
+     "mean": 0.0774,
      "state": "probability"
     },
-    "f80Prev": 0.1123,
+    "f80Prev": 0.1089,
     "rows": [
      {
       "cat": 4,
       "cells": 2,
-      "cellsPrev": 4,
+      "cellsPrev": 2,
       "stay": 0.7526,
       "ease": 0.2474,
       "worsen": "impossible"
@@ -58,7 +58,7 @@
      {
       "cat": 3,
       "cells": 114,
-      "cellsPrev": 136,
+      "cellsPrev": 114,
       "stay": 0.4902,
       "ease": 0.2905,
       "worsen": 0.2193
@@ -66,7 +66,7 @@
      {
       "cat": 2,
       "cells": 86,
-      "cellsPrev": 62,
+      "cellsPrev": 86,
       "stay": 0.7773,
       "ease": 0.0763,
       "worsen": 0.1464
@@ -77,18 +77,18 @@
     "id": "dillon",
     "label": "Dillon",
     "cells": 79,
-    "dryNow": 44.3,
-    "dryNowPrev": 36.2,
-    "dryAhead": 48.6,
+    "dryNow": 65.7,
+    "dryNowPrev": 44.3,
+    "dryAhead": 53.9,
     "f80": {
-     "mean": 0.1577,
+     "mean": 0.2301,
      "state": "probability"
     },
     "f90": {
-     "mean": 0.0592,
+     "mean": 0.1012,
      "state": "probability"
     },
-    "f80Prev": 0.139,
+    "f80Prev": 0.1577,
     "rows": [
      {
       "cat": 4,
@@ -101,7 +101,7 @@
      {
       "cat": 3,
       "cells": 20,
-      "cellsPrev": 19,
+      "cellsPrev": 20,
       "stay": 0.695,
       "ease": 0.2793,
       "worsen": null

@@ -1,9 +1,9 @@
 {
   "budget_bytes": 1000000000,
-  "recorded_bytes": 19718405,
+  "recorded_bytes": 21784469,
   "correction_bytes": 9216891,
-  "total_bytes": 28935296,
-  "remaining_bytes": 971064704,
+  "total_bytes": 31001360,
+  "remaining_bytes": 968998640,
   "corrections": [
     {
       "at": "2026-10-04T22:19:14.647153+00:00",
@@ -731,6 +731,83 @@
       "bytes": 42828,
       "timestamp": "2026-11-13T23:48:39+00:00",
       "note": "session=refresh-43529532760; sha256=bf900e978164b295e265e8ed3befcb58c1c4dae736db21c031dc16e3b7205afb; vintage=gridmet_erc/pueblo/2026/20261113T234825Z; bytes computed from the DAP2 wire format"
+    },
+    {
+      "source": "USDM-weekly",
+      "url": "https://droughtmonitor.unl.edu/data/shapefiles_m/USDM_20261117_M.zip",
+      "bytes": 1898219,
+      "timestamp": "2026-11-21T00:07:12+00:00",
+      "note": "session=refresh-44841543286; sha256=a78d4a8986cec77fbc8374df2b4868b5fb66c34e480ea764be8bc6079eca4218"
+    },
+    {
+      "source": "gridMET-DAP-meta",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc.dds",
+      "bytes": 385,
+      "timestamp": "2026-11-21T00:07:13+00:00",
+      "note": "session=refresh-44841543286; sha256=108974ce167b2ceb48772e3c5ebaa1908f17c1cc34e95ba72425f4c12a838adf"
+    },
+    {
+      "source": "gridMET-OPeNDAP",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc?energy_release_component-g day[302:323] bbox=(-105.110417, 39.597916, -104.589583, 39.910417)",
+      "bytes": 18088,
+      "timestamp": "2026-11-21T00:07:17+00:00",
+      "note": "session=refresh-44841543286; sha256=b5f268e16eaa7ec265b237eb21e13a36f2c5161b685b4e3180504a352a9a878e; vintage=gridmet_erc/denver/2026/20261121T000711Z; bytes computed from the DAP2 wire format"
+    },
+    {
+      "source": "gridMET-DAP-meta",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc.dds",
+      "bytes": 385,
+      "timestamp": "2026-11-21T00:07:18+00:00",
+      "note": "session=refresh-44841543286; sha256=108974ce167b2ceb48772e3c5ebaa1908f17c1cc34e95ba72425f4c12a838adf"
+    },
+    {
+      "source": "gridMET-OPeNDAP",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc?energy_release_component-g day[302:323] bbox=(-105.860417, 38.889583, -105.00625, 39.61875)",
+      "bytes": 42344,
+      "timestamp": "2026-11-21T00:07:20+00:00",
+      "note": "session=refresh-44841543286; sha256=6ad239a25ade44448fb8f24d1ef6249588fb772dcd79464c3cd50f17aa623125; vintage=gridmet_erc/upper_south_platte/2026/20261121T000711Z; bytes computed from the DAP2 wire format"
+    },
+    {
+      "source": "gridMET-DAP-meta",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc.dds",
+      "bytes": 385,
+      "timestamp": "2026-11-21T00:07:21+00:00",
+      "note": "session=refresh-44841543286; sha256=108974ce167b2ceb48772e3c5ebaa1908f17c1cc34e95ba72425f4c12a838adf"
+    },
+    {
+      "source": "gridMET-OPeNDAP",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc?energy_release_component-g day[302:323] bbox=(-106.277084, 39.347916, -105.75625, 39.702084)",
+      "bytes": 19240,
+      "timestamp": "2026-11-21T00:07:22+00:00",
+      "note": "session=refresh-44841543286; sha256=6ed94e17246207450f9eb56dfbf9b0c69f3c7731a18771a07ce46937d4f45a2b; vintage=gridmet_erc/dillon/2026/20261121T000711Z; bytes computed from the DAP2 wire format"
+    },
+    {
+      "source": "gridMET-DAP-meta",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc.dds",
+      "bytes": 385,
+      "timestamp": "2026-11-21T00:07:23+00:00",
+      "note": "session=refresh-44841543286; sha256=108974ce167b2ceb48772e3c5ebaa1908f17c1cc34e95ba72425f4c12a838adf"
+    },
+    {
+      "source": "gridMET-OPeNDAP",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc?energy_release_component-g day[302:323] bbox=(-106.192, 40.324, -104.943, 40.998)",
+      "bytes": 45156,
+      "timestamp": "2026-11-21T00:07:24+00:00",
+      "note": "session=refresh-44841543286; sha256=5db30bf1431ec3fd3e4cad147713e284127959e24ad002b682a27edb44549c24; vintage=gridmet_erc/larimer/2026/20261121T000711Z; bytes computed from the DAP2 wire format"
+    },
+    {
+      "source": "gridMET-DAP-meta",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc.dds",
+      "bytes": 385,
+      "timestamp": "2026-11-21T00:07:25+00:00",
+      "note": "session=refresh-44841543286; sha256=108974ce167b2ceb48772e3c5ebaa1908f17c1cc34e95ba72425f4c12a838adf"
+    },
+    {
+      "source": "gridMET-OPeNDAP",
+      "url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/erc/erc_2026.nc?energy_release_component-g day[302:323] bbox=(-105.051, 37.735, -104.054, 38.522)",
+      "bytes": 41092,
+      "timestamp": "2026-11-21T00:07:27+00:00",
+      "note": "session=refresh-44841543286; sha256=0b05e8cbdcae0a563b27b225f4cba045a9bd8b8e11266f5590a7a87b5144ccf2; vintage=gridmet_erc/pueblo/2026/20261121T000711Z; bytes computed from the DAP2 wire format"
     }
   ]
 }
