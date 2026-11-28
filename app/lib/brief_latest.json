@@ -1,23 +1,23 @@
 {
  "brief": {
-  "issue": "2026-11-17",
-  "prevIssue": "2026-11-10",
+  "issue": "2026-11-24",
+  "prevIssue": "2026-11-17",
   "denver": {
    "id": "denver",
    "label": "Denver",
    "cells": 52,
-   "dryNow": 43.1,
-   "dryNowPrev": 31.0,
-   "dryAhead": 47.9,
+   "dryNow": 48.6,
+   "dryNowPrev": 43.1,
+   "dryAhead": 49.8,
    "f80": {
-    "mean": 0.1555,
+    "mean": 0.1701,
     "state": "probability"
    },
    "f90": {
-    "mean": 0.0576,
+    "mean": 0.0656,
     "state": "probability"
    },
-   "f80Prev": 0.1154,
+   "f80Prev": 0.1555,
    "rows": [
     {
      "cat": 2,
@@ -34,18 +34,18 @@
     "id": "upper_south_platte",
     "label": "Upper South Platte",
     "cells": 202,
-    "dryNow": 46.7,
-    "dryNowPrev": 16.4,
-    "dryAhead": 49.3,
+    "dryNow": 51.7,
+    "dryNowPrev": 46.7,
+    "dryAhead": 50.7,
     "f80": {
-     "mean": 0.1888,
+     "mean": 0.1954,
      "state": "probability"
     },
     "f90": {
-     "mean": 0.0774,
+     "mean": 0.0798,
      "state": "probability"
     },
-    "f80Prev": 0.1089,
+    "f80Prev": 0.1888,
     "rows": [
      {
       "cat": 4,
@@ -77,18 +77,18 @@
     "id": "dillon",
     "label": "Dillon",
     "cells": 79,
-    "dryNow": 65.7,
-    "dryNowPrev": 44.3,
-    "dryAhead": 53.9,
+    "dryNow": 57.1,
+    "dryNowPrev": 65.7,
+    "dryAhead": 51.8,
     "f80": {
-     "mean": 0.2301,
+     "mean": 0.1992,
      "state": "probability"
     },
     "f90": {
-     "mean": 0.1012,
+     "mean": 0.0819,
      "state": "probability"
     },
-    "f80Prev": 0.1577,
+    "f80Prev": 0.2301,
     "rows": [
      {
       "cat": 4,
