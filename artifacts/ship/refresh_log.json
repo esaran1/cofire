@@ -1287,5 +1287,96 @@
   "bytes": 2025146,
   "looks": 3,
   "outcome": "updated"
+ },
+ {
+  "run_at": "2026-12-05 01:14:01.447546",
+  "session": "refresh-47459884351",
+  "target_published": "2026-12-01",
+  "usdm": [
+   {
+    "week": "2026-12-01",
+    "fetched": true,
+    "bytes": 1904460,
+    "sha256": "e45c9f4d5b3ef618c01a7d6687e9dc3f5938864ed8819994399fa18ffbb12455"
+   }
+  ],
+  "erc": [
+   {
+    "domain": "denver",
+    "year": 2026,
+    "new_days": 7,
+    "last_day": "2026-12-03",
+    "vintage": "gridmet_erc/denver/2026/20261205T011401Z",
+    "revised_cell_days": 903,
+    "bytes": 18088,
+    "materialized": "data/cache/erc_ext/denver_2026.nc"
+   },
+   {
+    "domain": "upper_south_platte",
+    "year": 2026,
+    "new_days": 7,
+    "last_day": "2026-12-03",
+    "vintage": "gridmet_erc/upper_south_platte/2026/20261205T011401Z",
+    "revised_cell_days": 4201,
+    "bytes": 42344,
+    "materialized": "data/cache/erc_ext/upper_south_platte_2026.nc"
+   },
+   {
+    "domain": "dillon",
+    "year": 2026,
+    "new_days": 7,
+    "last_day": "2026-12-03",
+    "vintage": "gridmet_erc/dillon/2026/20261205T011401Z",
+    "revised_cell_days": 1376,
+    "bytes": 19240,
+    "materialized": "data/cache/erc_ext/dillon_2026.nc"
+   },
+   {
+    "domain": "larimer",
+    "year": 2026,
+    "new_days": 7,
+    "last_day": "2026-12-03",
+    "vintage": "gridmet_erc/larimer/2026/20261205T011401Z",
+    "revised_cell_days": 5147,
+    "bytes": 45156,
+    "materialized": "data/cache/erc_ext/larimer_2026.nc"
+   },
+   {
+    "domain": "pueblo",
+    "year": 2026,
+    "new_days": 7,
+    "last_day": "2026-12-03",
+    "vintage": "gridmet_erc/pueblo/2026/20261205T011401Z",
+    "revised_cell_days": 3493,
+    "bytes": 41092,
+    "materialized": "data/cache/erc_ext/pueblo_2026.nc"
+   }
+  ],
+  "revised_cell_days": {
+   "denver": 903,
+   "upper_south_platte": 4201,
+   "dillon": 1376,
+   "larimer": 5147,
+   "pueblo": 3493
+  },
+  "target": "2026-12-01",
+  "export_changed": true,
+  "issues": [
+   "2026-01-06",
+   "2026-12-01"
+  ],
+  "usdm_mean_at_target": {
+   "denver": 2.0,
+   "dillon": 3.722,
+   "larimer": 2.683,
+   "pueblo": 0.625,
+   "upper_south_platte": 2.574
+  },
+  "published": [
+   "2026-12-01"
+  ],
+  "bytes": 2072305,
+  "looks": 3,
+  "outcome": "updated"
  }
 ]

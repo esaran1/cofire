@@ -2622,5 +2622,105 @@
    "last_date": "2026-11-19",
    "max_abs": 8.0
   }
+ },
+ {
+  "id": "gridmet_erc/denver/2026/20261205T011401Z",
+  "source": "gridmet_erc",
+  "domain": "denver",
+  "year": 2026,
+  "first_day": "2026-11-13",
+  "last_day": "2026-12-03",
+  "fetched_at": "2026-12-05T01:14:01.447546",
+  "kind": "fetch",
+  "file": "data/vintages/gridmet_erc/denver_2026/20261205T011401Z_2026-11-13_2026-12-03.nc",
+  "sha256": "ab3b391c4a5d45ec21c54d0e7008d5182a39333e6b837a459b48d544211a952c",
+  "revisions": {
+   "n_cell_days": 903,
+   "window_days": 365,
+   "log": "artifacts/vintages/revisions/denver_2026_20261205T011401Z.csv.gz",
+   "first_date": "2026-11-13",
+   "last_date": "2026-11-26",
+   "max_abs": 12.0
+  }
+ },
+ {
+  "id": "gridmet_erc/upper_south_platte/2026/20261205T011401Z",
+  "source": "gridmet_erc",
+  "domain": "upper_south_platte",
+  "year": 2026,
+  "first_day": "2026-11-13",
+  "last_day": "2026-12-03",
+  "fetched_at": "2026-12-05T01:14:01.447546",
+  "kind": "fetch",
+  "file": "data/vintages/gridmet_erc/upper_south_platte_2026/20261205T011401Z_2026-11-13_2026-12-03.nc",
+  "sha256": "38f2e1f73c2ad1af3953de26a965aafd20babd610a078aae3da5bd8eb3bf0cf0",
+  "revisions": {
+   "n_cell_days": 4201,
+   "window_days": 365,
+   "log": "artifacts/vintages/revisions/upper_south_platte_2026_20261205T011401Z.csv.gz",
+   "first_date": "2026-11-13",
+   "last_date": "2026-11-26",
+   "max_abs": 12.0
+  }
+ },
+ {
+  "id": "gridmet_erc/dillon/2026/20261205T011401Z",
+  "source": "gridmet_erc",
+  "domain": "dillon",
+  "year": 2026,
+  "first_day": "2026-11-13",
+  "last_day": "2026-12-03",
+  "fetched_at": "2026-12-05T01:14:01.447546",
+  "kind": "fetch",
+  "file": "data/vintages/gridmet_erc/dillon_2026/20261205T011401Z_2026-11-13_2026-12-03.nc",
+  "sha256": "64627482edc3d2d154a3371a0b5c7565786527fb5e5390bbc81fa5db600462df",
+  "revisions": {
+   "n_cell_days": 1376,
+   "window_days": 365,
+   "log": "artifacts/vintages/revisions/dillon_2026_20261205T011401Z.csv.gz",
+   "first_date": "2026-11-13",
+   "last_date": "2026-11-26",
+   "max_abs": 14.0
+  }
+ },
+ {
+  "id": "gridmet_erc/larimer/2026/20261205T011401Z",
+  "source": "gridmet_erc",
+  "domain": "larimer",
+  "year": 2026,
+  "first_day": "2026-11-13",
+  "last_day": "2026-12-03",
+  "fetched_at": "2026-12-05T01:14:01.447546",
+  "kind": "fetch",
+  "file": "data/vintages/gridmet_erc/larimer_2026/20261205T011401Z_2026-11-13_2026-12-03.nc",
+  "sha256": "d9f901e2269abb0ab16cbc02cb4e1d06a3b0d6fc41f3b9d3d3201f62e6b87440",
+  "revisions": {
+   "n_cell_days": 5147,
+   "window_days": 365,
+   "log": "artifacts/vintages/revisions/larimer_2026_20261205T011401Z.csv.gz",
+   "first_date": "2026-11-13",
+   "last_date": "2026-11-26",
+   "max_abs": 19.0
+  }
+ },
+ {
+  "id": "gridmet_erc/pueblo/2026/20261205T011401Z",
+  "source": "gridmet_erc",
+  "domain": "pueblo",
+  "year": 2026,
+  "first_day": "2026-11-13",
+  "last_day": "2026-12-03",
+  "fetched_at": "2026-12-05T01:14:01.447546",
+  "kind": "fetch",
+  "file": "data/vintages/gridmet_erc/pueblo_2026/20261205T011401Z_2026-11-13_2026-12-03.nc",
+  "sha256": "1abfce9e51965b72608391afffbb3bf18b20e53eb6107080acd03f9e342b129b",
+  "revisions": {
+   "n_cell_days": 3493,
+   "window_days": 365,
+   "log": "artifacts/vintages/revisions/pueblo_2026_20261205T011401Z.csv.gz",
+   "first_date": "2026-11-13",
+   "last_date": "2026-11-26",
+   "max_abs": 9.0
+  }
  }
 ]

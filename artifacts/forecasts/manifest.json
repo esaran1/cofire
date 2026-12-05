@@ -374,5 +374,13 @@
   "bytes": 57956,
   "published_at": "2026-11-28T01:34:42Z",
   "backfilled": false
+ },
+ {
+  "issue": "2026-12-01",
+  "file": "2026-12-01.json.gz",
+  "sha256": "c1795ece235bbb275e18c81b52486c656f81bac9b9f44c9046c4f94121786b2b",
+  "bytes": 59882,
+  "published_at": "2026-12-05T01:14:01Z",
+  "backfilled": false
  }
 ]
